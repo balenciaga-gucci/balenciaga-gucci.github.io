@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111020">
+    <meta name="description" content="Play Uppgrader, earn tokens, and unlock new portfolio aesthetics.">
+    <title>Uppgrader — Mehdi Hasanli</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Mehdi Hasanli, home"><span class="wordmark-mark">M.</span><span>Mehdi Hasanli</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a class="nav-game-link" href="uppgrader.html" aria-current="page">Uppgrader <span class="nav-token-chip"><span data-nav-tokens>3</span> tokens</span></a>
+      </nav>
+      <a class="github-link" href="https://github.com/balenciaga-gucci" target="_blank" rel="noreferrer" aria-label="View Mehdi Hasanli's GitHub profile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.69.08-.69 1.12.08 1.72 1.15 1.72 1.15 1 .1.87 1.98 3.65 1.41.1-.73.39-1.22.7-1.5-2.47-.28-5.06-1.24-5.06-5.5 0-1.21.43-2.2 1.14-2.98-.12-.28-.5-1.41.11-2.94 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.04-1.14 3.04-1.14.61 1.53.23 2.66.12 2.94.71.78 1.14 1.77 1.14 2.98 0 4.27-2.59 5.21-5.07 5.49.4.35.76 1.02.76 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </header>
+
+    <main id="main" class="page-shell interior-page upgrader-page">
+      <section class="interior-intro">
+        <p class="eyebrow"><span class="status-dot"></span> UPPGRADER · DESIGN LAB</p>
+        <h1>Spin to change<br>your <em>style.</em></h1>
+        <p class="interior-lede">Wager tokens on the wheel to unlock a new look. Earn tokens while you explore or with the clicker below.</p>
+      </section>
+
+      <section class="luck-booth" aria-labelledby="luck-title">
+        <div class="booth-topbar">
+          <div class="booth-brand">
+            <span class="booth-mark" aria-hidden="true">✳</span>
+            <div>
+              <p class="booth-overline">UPPGRADER · STYLE DROP TERMINAL</p>
+              <h2 id="luck-title">Change your <em>aesthetic.</em></h2>
+            </div>
+          </div>
+          <div class="wallet" aria-label="Token balance">
+            <span class="wallet-label">YOUR TOKENS</span>
+            <span class="wallet-amount"><span class="token-icon" aria-hidden="true">✦</span><span data-token-balance>3</span></span>
+          </div>
+        </div>
+        <div class="booth-board">
+          <aside class="station-panel stake-panel" aria-label="Choose your token wager">
+            <div class="console-label"><span class="online-dot"></span> YOUR WAGER</div>
+            <div class="stake-amount"><span class="stake-token" aria-hidden="true">✦</span><span data-bet-value>1</span></div>
+            <p class="stake-unit">TOKENS PER SPIN</p>
+            <div class="bet-choices" role="group" aria-label="Choose how many tokens to wager">
+              <button type="button" data-bet-amount="1" aria-pressed="true">1</button>
+              <button type="button" data-bet-amount="2" aria-pressed="false">2</button>
+              <button type="button" data-bet-amount="3" aria-pressed="false">3</button>
+            </div>
+            <div class="station-divider"></div>
+            <div class="station-detail"><span>Miss cost</span><strong data-bet-loss>−1 token</strong></div>
+            <div class="station-detail"><span>Win chance</span><strong data-win-chance>15%</strong></div>
+          </aside>
+          <div class="chance-console">
+            <div class="wheel-stage" data-wheel-stage>
+              <div class="console-label">UPPGRADER <span class="console-id">ROUND <span data-round>00</span></span></div>
+              <div class="odds-wheel-wrap">
+                <span class="odds-pointer" aria-hidden="true">▼</span>
+                <div class="odds-wheel" data-wheel-dial role="img" aria-label="15 percent green success area and 85 percent miss area">
+                  <span class="wheel-sector-label wheel-success-label">SUCCESS</span>
+                  <span class="wheel-sector-label wheel-miss-label">MISS</span>
+                  <div class="wheel-hub">
+                    <strong data-wheel-value>15%</strong>
+                    <span>WIN CHANCE</span>
+                  </div>
+                </div>
+              </div>
+              <div class="odds-display"><span data-win-odds>15%</span> SUCCESS <span class="odds-divider">/</span> <span data-loss-odds>85%</span> MISS</div>
+              <button class="roll-button" type="button" data-attempt-upgrade><span aria-hidden="true">↗</span> <span data-attempt-label>Spin the Uppgrader</span> <span class="button-cost" data-spin-bet>1 TOKEN</span></button>
+              <p class="roll-result" data-attempt-result aria-live="polite">The pointer must stop in green to win.</p>
+            </div>
+            <div class="case-stage" data-case-stage hidden>
+              <div class="console-label">STYLE DROP CASE <span class="console-id">ROUND <span data-case-round>00</span></span></div>
+              <h3 class="case-title">Your style is in the case.</h3>
+              <p class="case-subtitle">The reel slows to reveal your drop.</p>
+              <div class="case-window" data-case-window aria-label="Style drop roulette">
+                <span class="case-pointer" aria-hidden="true"></span>
+                <div class="case-track" data-case-track></div>
+              </div>
+              <p class="case-rarity-odds" data-rarity-odds>RARE 56% · EPIC 28% · MYTHIC 14% · LEGENDARY 2%</p>
+              <p class="case-result" data-case-result aria-live="polite">Opening case…</p>
+              <div class="case-choice" data-case-choice hidden>
+                <button class="roll-button case-equip-button" type="button" data-equip-drop>Equip this look</button>
+                <button class="roll-button case-next-button" type="button" data-case-next>Keep current look</button>
+              </div>
+            </div>
+          </div>
+          <aside class="station-panel prize-panel" aria-label="Possible prizes">
+            <div class="console-label">DESIGN DROPS</div>
+            <div class="prize-emblem" aria-hidden="true"><span>✦</span></div>
+            <p class="prize-label">ONE NEW LOOK</p>
+            <p class="prize-value">13 <span>styles</span></p>
+            <p class="prize-description">Win the green sector, then open a weighted style case. Legendary Synthwave is the rarest; Wabi-sabi is Epic.</p>
+          </aside>
+        </div>
+        <p class="virtual-token-note"><span aria-hidden="true">ⓘ</span> A miss loses your wager. A win returns it and opens the style case. Higher wagers improve your chance of reaching the case.</p>
+      </section>
+
+      <section class="earn-panel" aria-labelledby="earn-title">
+        <div class="earn-heading">
+          <div><p class="eyebrow">TOKEN ARCADE</p><h2 id="earn-title">Earn more <em>tokens.</em></h2></div>
+          <span class="earn-note">No real money or prizes</span>
+        </div>
+        <div class="minigame-grid">
+          <article class="minigame-card timer-card">
+            <div class="minigame-icon" aria-hidden="true">◷</div>
+            <p class="minigame-kicker">PASSIVE EARNER</p>
+            <h3>Time on site</h3>
+            <p>Gain 1 token for every minute you spend exploring the website.</p>
+            <div class="timer-countdown"><span>Next token in</span><strong data-token-timer>01:00</strong></div>
+            <progress class="timer-progress" max="60" value="0" data-timer-progress aria-label="Time until next token"></progress>
+          </article>
+          <article class="minigame-card clicker-card">
+            <div class="minigame-icon" aria-hidden="true">✳</div>
+            <p class="minigame-kicker">MINIGAME 01</p>
+            <h3>Token clicker</h3>
+            <p>Tap 50 times to earn a token. Your progress saves between visits.</p>
+            <progress class="clicker-progress" max="50" value="0" data-clicker-progress aria-label="Clicks toward your next token"></progress>
+            <p class="clicker-count"><span data-clicker-count>0</span> / 50 clicks</p>
+            <button class="clicker-button" type="button" data-clicker-button><span aria-hidden="true">✦</span> Tap to click</button>
+            <p class="clicker-result" data-clicker-result aria-live="polite">50 clicks = 1 token</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cheat-panel" aria-labelledby="cheat-title">
+        <div>
+          <p class="cheat-kicker">HIDDEN UNLOCK</p>
+          <h2 id="cheat-title">Already know the code?</h2>
+          <p class="cheat-copy">Enter the secret word to unlock the full collection. Your current look won't change.</p>
+        </div>
+        <div class="cheat-entry">
+          <label for="cheat-code">Secret code</label>
+          <input id="cheat-code" data-cheat-code type="text" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="cheat-result" placeholder="TYPE CODE">
+          <p class="cheat-result" id="cheat-result" data-cheat-result aria-live="polite">Type the code to unlock all 13 designs.</p>
+        </div>
+      </section>
+
+      <section class="upgrade-console design-inventory" aria-labelledby="inventory-title">
+        <div class="upgrade-console-heading">
+          <div><p class="console-label">YOUR AESTHETIC COLLECTION</p><p class="upgrade-intro" id="inventory-title">Win the dial, reveal a style in the case, then equip any look you own.</p></div>
+          <span class="workshop-tag"><span data-owned-count>0</span> / 13 DESIGNS</span>
+        </div>
+        <div class="design-grid">
+          <article class="upgrade-card design-card" data-design-card="neo-brutalism" data-rarity="rare">
+            <div class="design-swatch swatch-neo" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">01</span><span class="rarity-label rarity-rare">RARE</span></div>
+            <h3>Neo-brutalism</h3>
+            <p>Hard edges, loud blocks, and fearless contrast.</p>
+            <button class="style-choice" type="button" data-equip-design="neo-brutalism" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="neo-brutalism">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="pixel-art" data-rarity="rare">
+            <div class="design-swatch swatch-pixel" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">02</span><span class="rarity-label rarity-rare">RARE</span></div>
+            <h3>Pixel art</h3>
+            <p>Chunky shapes and playful 8-bit color.</p>
+            <button class="style-choice" type="button" data-equip-design="pixel-art" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="pixel-art">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="y2k" data-rarity="epic">
+            <div class="design-swatch swatch-y2k" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">03</span><span class="rarity-label rarity-epic">EPIC</span></div>
+            <h3>Y2K</h3>
+            <p>Chrome shine, glossy gradients, and bubblegum color.</p>
+            <button class="style-choice" type="button" data-equip-design="y2k" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="y2k">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card legendary-card" data-design-card="synthwave" data-rarity="legendary">
+            <div class="design-swatch swatch-synthwave" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">04</span><span class="rarity-label rarity-legendary">LEGENDARY</span></div>
+            <h3>Synthwave</h3>
+            <p>After-dark purples, electric pink, and neon blue.</p>
+            <button class="style-choice legendary-choice" type="button" data-equip-design="synthwave" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="synthwave">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="ethereal" data-rarity="mythic">
+            <div class="design-swatch swatch-ethereal" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">05</span><span class="rarity-label rarity-mythic">MYTHIC</span></div>
+            <h3>Ethereal</h3>
+            <p>Soft light, airy space, and a quiet dreamlike palette.</p>
+            <button class="style-choice" type="button" data-equip-design="ethereal" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="ethereal">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="bohemian" data-rarity="mythic">
+            <div class="design-swatch swatch-bohemian" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">06</span><span class="rarity-label rarity-mythic">MYTHIC</span></div>
+            <h3>Bohemian</h3>
+            <p>Earthy terracotta, woven warmth, and free-flowing shapes.</p>
+            <button class="style-choice" type="button" data-equip-design="bohemian" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="bohemian">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="wabi-sabi" data-rarity="epic">
+            <div class="design-swatch swatch-wabi" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">07</span><span class="rarity-label rarity-epic">EPIC</span></div>
+            <h3>Wabi-sabi</h3>
+            <p>Natural texture, considered imperfection, and quiet beauty.</p>
+            <button class="style-choice" type="button" data-equip-design="wabi-sabi" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="wabi-sabi">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="voxel-menu" data-rarity="rare">
+            <div class="design-swatch swatch-voxel" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">08</span><span class="rarity-label rarity-rare">RARE</span></div>
+            <h3>Voxel Workshop</h3>
+            <p>Block-built grids, crafted panels, and chunky map textures.</p>
+            <button class="style-choice" type="button" data-equip-design="voxel-menu" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="voxel-menu">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="neon-coastline" data-rarity="epic">
+            <div class="design-swatch swatch-coastline" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">09</span><span class="rarity-label rarity-epic">EPIC</span></div>
+            <h3>Neon Coastline</h3>
+            <p>Palm silhouettes, hot-pink skies, and chrome city lights.</p>
+            <button class="style-choice" type="button" data-equip-design="neon-coastline" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="neon-coastline">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="heartline-rpg" data-rarity="epic">
+            <div class="design-swatch swatch-heartline" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">10</span><span class="rarity-label rarity-epic">EPIC</span></div>
+            <h3>Heartline RPG</h3>
+            <p>Pixel scenes, warm dialogue windows, and storybook charm.</p>
+            <button class="style-choice" type="button" data-equip-design="heartline-rpg" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="heartline-rpg">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="cinder-crown" data-rarity="mythic">
+            <div class="design-swatch swatch-cinder" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">11</span><span class="rarity-label rarity-mythic">MYTHIC</span></div>
+            <h3>Cinder Crown</h3>
+            <p>Ashen stone, ember reds, and solemn high-fantasy lettering.</p>
+            <button class="style-choice" type="button" data-equip-design="cinder-crown" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="cinder-crown">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card" data-design-card="aether-arena" data-rarity="mythic">
+            <div class="design-swatch swatch-aether" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">12</span><span class="rarity-label rarity-mythic">MYTHIC</span></div>
+            <h3>Aether Arena</h3>
+            <p>An arcane battlefield of midnight blue, gold, and rival factions.</p>
+            <button class="style-choice" type="button" data-equip-design="aether-arena" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="aether-arena">LOCKED</span>
+          </article>
+          <article class="upgrade-card design-card legendary-card" data-design-card="final-chamber" data-rarity="legendary">
+            <div class="design-swatch swatch-chamber" aria-hidden="true"></div>
+            <div class="upgrade-title-row"><span class="upgrade-number">13</span><span class="rarity-label rarity-legendary">LEGENDARY</span></div>
+            <h3>Final Chamber</h3>
+            <p>A worn analog control room, stark warnings, and tense monochrome.</p>
+            <button class="style-choice legendary-choice" type="button" data-equip-design="final-chamber" hidden inert aria-pressed="false">Equip style</button>
+            <span class="upgrade-state" data-design-status="final-chamber">LOCKED</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-shell">
+      <a class="wordmark footer-mark" href="index.html"><span class="wordmark-mark">M.</span><span>Mehdi Hasanli</span></a>
+      <span>Built with curiosity, one iteration at a time.</span>
+      <a class="footer-github" href="https://github.com/balenciaga-gucci/balenciaga-gucci.github.io" target="_blank" rel="noreferrer">Source on GitHub ↗</a>
+      <span class="copyright">© <span data-year>2026</span> Mehdi Hasanli</span>
+    </footer>
+  </body>
+</html>

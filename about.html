@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f3eb">
+    <meta name="description" content="Learn about Mehdi Hasanli, an Electrical and Electronics Engineering student at ADA University.">
+    <title>About — Mehdi Hasanli</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Mehdi Hasanli, home"><span class="wordmark-mark">M.</span><span>Mehdi Hasanli</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="projects.html">Projects</a>
+        <a class="nav-game-link" href="uppgrader.html">Uppgrader <span class="nav-token-chip"><span data-nav-tokens>3</span> tokens</span></a>
+      </nav>
+      <a class="github-link" href="https://github.com/balenciaga-gucci" target="_blank" rel="noreferrer" aria-label="View Mehdi Hasanli's GitHub profile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.69.08-.69 1.12.08 1.72 1.15 1.72 1.15 1 .1.87 1.98 3.65 1.41.1-.73.39-1.22.7-1.5-2.47-.28-5.06-1.24-5.06-5.5 0-1.21.43-2.2 1.14-2.98-.12-.28-.5-1.41.11-2.94 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.04-1.14 3.04-1.14.61 1.53.23 2.66.12 2.94.71.78 1.14 1.77 1.14 2.98 0 4.27-2.59 5.21-5.07 5.49.4.35.76 1.02.76 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </header>
+
+    <main id="main" class="page-shell interior-page">
+      <section class="interior-intro">
+        <p class="eyebrow"><span class="status-dot"></span> THE PERSON BEHIND THE PROJECTS</p>
+        <h1>Still figuring<br>it <em>out.</em></h1>
+        <p class="interior-lede">I’m <strong>Mehdi Hasanli</strong>, studying Electrical and Electronics Engineering at ADA University. I enjoy learning how digital logic works, from simple gates to the transistors behind them.</p>
+      </section>
+
+      <section class="about-facts" aria-label="A starting point">
+        <div class="fact-card">
+          <span class="fact-number">01</span>
+          <h2>Where I’m starting</h2>
+          <p>I study Electrical and Electronics Engineering at ADA University. My projects include building logic gates and programming a robot to navigate paths.</p>
+        </div>
+        <div class="fact-card">
+          <span class="fact-number">02</span>
+          <h2>What I’m curious about</h2>
+          <p>I enjoy working with logic gates and understanding how transistors make them function, both in simulation and on a physical breadboard.</p>
+        </div>
+        <div class="fact-card">
+          <span class="fact-number">03</span>
+          <h2>Outside the classroom</h2>
+          <p>I’m a professional Dota 2 player and enjoy playing basketball. I speak Azerbaijani and Russian natively, English and German at C1, and Turkish at B2.</p>
+        </div>
+      </section>
+
+      <section class="quest-section" aria-labelledby="quest-title">
+        <div class="quest-heading">
+          <div>
+            <p class="eyebrow">YOUR STORY, YOUR RULES</p>
+            <h2 id="quest-title">Build your field notes.</h2>
+            <p>Three little prompts to help you make this page yours. Write a note, save it on this device, and watch your progress grow.</p>
+          </div>
+          <div class="quest-progress" aria-live="polite">
+            <span class="progress-number"><span data-progress>0</span><span class="progress-slash"> / 3</span></span>
+            <span class="progress-caption">notes collected</span>
+          </div>
+        </div>
+        <div class="quest-list">
+          <article class="quest-card">
+            <span class="quest-marker">01</span>
+            <div class="quest-copy"><h3>The first spark</h3><p>What question, person, or moment got you interested in learning something new?</p><p class="quest-image-hint">Mention a person's name, such as Einstein, to search Wikipedia and then Openverse for an image.</p></div>
+            <label class="sr-only" for="note-spark">Your note about what sparked your interest</label>
+            <textarea id="note-spark" data-quest="spark" rows="2" placeholder="A moment, a question, a small detail…"></textarea>
+            <div class="person-photo-result" data-person-photo aria-live="polite" hidden></div>
+            <span class="quest-status" data-status="spark">Not started</span>
+          </article>
+          <article class="quest-card">
+            <span class="quest-marker">02</span>
+            <div class="quest-copy quest-copy-illustrated">
+              <img class="quest-illustration" src="assets/project-one.svg" alt="" aria-hidden="true">
+              <div><h3>A thing I tried</h3><p>Describe one project or challenge you actually worked on. What did you learn?</p></div>
+            </div>
+            <label class="sr-only" for="note-build">Your note about something you tried</label>
+            <textarea id="note-build" data-quest="build" rows="2" placeholder="What you tried, what happened…"></textarea>
+            <span class="quest-status" data-status="build">Not started</span>
+          </article>
+          <article class="quest-card">
+            <span class="quest-marker">03</span>
+            <div class="quest-copy quest-copy-illustrated">
+              <img class="quest-illustration" src="assets/project-code.svg" alt="" aria-hidden="true">
+              <div><h3>What comes next</h3><p>What would you like to learn or make next? Keep it honest and specific.</p></div>
+            </div>
+            <label class="sr-only" for="note-next">Your note about what you would like to try next</label>
+            <textarea id="note-next" data-quest="next" rows="2" placeholder="Something I want to explore…"></textarea>
+            <span class="quest-status" data-status="next">Not started</span>
+          </article>
+        </div>
+        <p class="quest-privacy">Your notes stay in this browser. If a person's name is detected in the first note, only that name is searched on Wikipedia and Openverse for an image. Image credits link to their source and license.</p>
+      </section>
+      <div class="page-next"><span>Next up</span><a href="projects.html">The projects <span aria-hidden="true">→</span></a></div>
+    </main>
+
+    <footer class="site-footer page-shell">
+      <a class="wordmark footer-mark" href="index.html"><span class="wordmark-mark">M.</span><span>Mehdi Hasanli</span></a>
+      <span>Built with curiosity, one iteration at a time.</span>
+      <a class="footer-github" href="https://github.com/balenciaga-gucci/balenciaga-gucci.github.io" target="_blank" rel="noreferrer">Source on GitHub ↗</a>
+      <span class="copyright">© <span data-year>2026</span> Mehdi Hasanli</span>
+    </footer>
+  </body>
+</html>
