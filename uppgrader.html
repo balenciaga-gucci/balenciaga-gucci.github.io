@@ -60,25 +60,27 @@
             </div>
             <div class="station-divider"></div>
             <div class="station-detail"><span>Miss cost</span><strong data-bet-loss>−1 token</strong></div>
-            <div class="station-detail"><span>Win chance</span><strong data-win-chance>15%</strong></div>
+            <div class="station-detail"><span>Win chance</span><strong data-win-chance>20%</strong></div>
           </aside>
           <div class="chance-console">
             <div class="wheel-stage" data-wheel-stage>
               <div class="console-label">UPPGRADER <span class="console-id">ROUND <span data-round>00</span></span></div>
               <div class="odds-wheel-wrap">
-                <span class="odds-pointer" aria-hidden="true">▼</span>
-                <div class="odds-wheel" data-wheel-dial role="img" aria-label="15 percent green success area and 85 percent miss area">
+                <div class="odds-wheel" data-wheel-dial data-bet="1" role="img" aria-label="20 percent green success area and 80 percent miss area">
                   <span class="wheel-sector-label wheel-success-label">SUCCESS</span>
                   <span class="wheel-sector-label wheel-miss-label">MISS</span>
                   <div class="wheel-hub">
-                    <strong data-wheel-value>15%</strong>
+                    <strong data-wheel-value>20%</strong>
                     <span>WIN CHANCE</span>
                   </div>
                 </div>
+                <div class="odds-pointer-orbit" data-wheel-pointer aria-hidden="true">
+                  <span class="odds-pointer"></span>
+                </div>
               </div>
-              <div class="odds-display"><span data-win-odds>15%</span> SUCCESS <span class="odds-divider">/</span> <span data-loss-odds>85%</span> MISS</div>
+              <div class="odds-display"><span data-win-odds>20%</span> SUCCESS <span class="odds-divider">/</span> <span data-loss-odds>80%</span> MISS</div>
               <button class="roll-button" type="button" data-attempt-upgrade><span aria-hidden="true">↗</span> <span data-attempt-label>Spin the Uppgrader</span> <span class="button-cost" data-spin-bet>1 TOKEN</span></button>
-              <p class="roll-result" data-attempt-result aria-live="polite">The pointer must stop in green to win.</p>
+              <p class="roll-result" data-attempt-result aria-live="polite">The arrow spins clockwise. Land in green to win.</p>
             </div>
             <div class="case-stage" data-case-stage hidden>
               <div class="console-label">STYLE DROP CASE <span class="console-id">ROUND <span data-case-round>00</span></span></div>
@@ -87,6 +89,7 @@
               <div class="case-window" data-case-window aria-label="Style drop roulette">
                 <span class="case-pointer" aria-hidden="true"></span>
                 <div class="case-track" data-case-track></div>
+                <div class="win-celebration" data-win-celebration aria-hidden="true" hidden></div>
               </div>
               <p class="case-rarity-odds" data-rarity-odds>RARE 56% · EPIC 28% · MYTHIC 14% · LEGENDARY 2%</p>
               <p class="case-result" data-case-result aria-live="polite">Opening case…</p>
@@ -138,12 +141,12 @@
         <div>
           <p class="cheat-kicker">HIDDEN UNLOCK</p>
           <h2 id="cheat-title">Already know the code?</h2>
-          <p class="cheat-copy">Enter the secret word to unlock the full collection. Your current look won't change.</p>
+          <p class="cheat-copy">Enter HESOYAM to add 150 tokens. Your designs and current look stay unchanged.</p>
         </div>
         <div class="cheat-entry">
           <label for="cheat-code">Secret code</label>
           <input id="cheat-code" data-cheat-code type="text" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="cheat-result" placeholder="TYPE CODE">
-          <p class="cheat-result" id="cheat-result" data-cheat-result aria-live="polite">Type the code to unlock all 13 designs.</p>
+          <p class="cheat-result" id="cheat-result" data-cheat-result aria-live="polite">Type HESOYAM to claim 150 tokens.</p>
         </div>
       </section>
 

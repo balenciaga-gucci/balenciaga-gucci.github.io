@@ -371,7 +371,7 @@ const designItems = [
   { id: "synthwave", title: "Synthwave", rarity: "legendary", dropWeight: 1 },
   { id: "final-chamber", title: "Final Chamber", rarity: "legendary", dropWeight: 1 }
 ];
-const winChances = { 1: 0.15, 2: 0.22, 3: 0.3 };
+const winChances = { 1: 0.2, 2: 0.27, 3: 0.5 };
 const defaultGameState = {
   balance: 3,
   upgrades: [],
@@ -490,6 +490,7 @@ function renderGame() {
   if (wheelDial) {
     wheelDial.setAttribute("aria-label", `${percent}% green success area and ${100 - percent}% miss area`);
     wheelDial.style.setProperty("--success-angle", `${percent * 3.6}deg`);
+    wheelDial.dataset.bet = String(gameState.bet);
   }
   const wheelValue = document.querySelector("[data-wheel-value]");
   if (wheelValue) wheelValue.textContent = `${percent}%`;
@@ -638,11 +639,82 @@ function buildCaseReel(prize) {
   return winnerIndex;
 }
 
+function createWinAudioContext() {
+  const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContextConstructor) return null;
+
+  try {
+    return new AudioContextConstructor();
+  } catch (error) {
+    console.warn("The win sound could not be initialized.", error);
+    return null;
+  }
+}
+
+function playWinChime(audioContext) {
+  if (!audioContext || audioContext.state === "closed") return;
+
+  const notes = [523.25, 659.25, 783.99, 1046.5];
+  const startAt = audioContext.currentTime + 0.02;
+  notes.forEach((frequency, index) => {
+    const noteStart = startAt + index * 0.09;
+    const oscillator = audioContext.createOscillator();
+    const volume = audioContext.createGain();
+    oscillator.type = "sine";
+    oscillator.frequency.setValueAtTime(frequency, noteStart);
+    volume.gain.setValueAtTime(0.0001, noteStart);
+    volume.gain.exponentialRampToValueAtTime(0.12, noteStart + 0.02);
+    volume.gain.exponentialRampToValueAtTime(0.0001, noteStart + 0.3);
+    oscillator.connect(volume);
+    volume.connect(audioContext.destination);
+    oscillator.start(noteStart);
+    oscillator.stop(noteStart + 0.31);
+  });
+  window.setTimeout(() => {
+    if (audioContext.state !== "closed") audioContext.close();
+  }, 800);
+}
+
+function celebrateDrop() {
+  const celebration = document.querySelector("[data-win-celebration]");
+  if (!celebration) return;
+
+  const symbols = ["✦", "✧", "★", "●"];
+  const colors = ["#f5d76e", "#8ce8a8", "#ff8fb2", "#8ecbff", "#fff4d1"];
+  celebration.replaceChildren();
+
+  for (let index = 0; index < 26; index += 1) {
+    const particle = document.createElement("span");
+    particle.className = "win-particle";
+    particle.textContent = symbols[index % symbols.length];
+    particle.style.setProperty("--burst-x", `${Math.round(Math.random() * 240 - 120)}px`);
+    particle.style.setProperty("--burst-y", `${Math.round(Math.random() * 115 - 58)}px`);
+    particle.style.setProperty("--burst-turn", `${Math.round(Math.random() * 240 - 120)}deg`);
+    particle.style.setProperty("--burst-delay", `${Math.round(Math.random() * 100)}ms`);
+    particle.style.setProperty("--burst-color", colors[index % colors.length]);
+    celebration.append(particle);
+  }
+
+  const label = document.createElement("strong");
+  label.className = "win-celebration-label";
+  label.textContent = "NEW STYLE UNLOCKED!";
+  celebration.append(label);
+  celebration.hidden = false;
+  celebration.classList.remove("is-active");
+  void celebration.offsetWidth;
+  celebration.classList.add("is-active");
+  window.setTimeout(() => {
+    celebration.hidden = true;
+    celebration.classList.remove("is-active");
+  }, 1400);
+}
+
 const attemptButton = document.querySelector("[data-attempt-upgrade]");
 if (attemptButton) {
   const result = document.querySelector("[data-attempt-result]");
   const wheelStage = document.querySelector("[data-wheel-stage]");
   const wheelDial = document.querySelector("[data-wheel-dial]");
+  const wheelPointer = document.querySelector("[data-wheel-pointer]");
   const caseStage = document.querySelector("[data-case-stage]");
   const caseWindow = document.querySelector("[data-case-window]");
   const caseTrack = document.querySelector("[data-case-track]");
@@ -665,23 +737,26 @@ if (attemptButton) {
     const won = landingPercent < winChance * 100;
     const prizePool = designItems.filter((item) => !gameState.upgrades.includes(item.id));
     const prize = won ? choosePrize(prizePool) : null;
-    const wheelRotation = 2160 - landingPercent * 3.6;
+    const pointerRotation = 2160 + landingPercent * 3.6;
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const winAudio = won ? createWinAudioContext() : null;
 
     spinInProgress = true;
     result.textContent = "The pointer is spinning. Land in green to win.";
     result.classList.remove("is-loss", "is-win");
-    wheelDial.classList.remove("is-spinning", "is-loss", "is-win");
-    wheelDial.style.transform = "rotate(0deg)";
-    wheelDial.style.setProperty("--wheel-final-rotation", `${wheelRotation}deg`);
-    void wheelDial.offsetWidth;
-    wheelDial.classList.add("is-spinning");
+    wheelDial.classList.remove("is-loss", "is-win");
+    wheelPointer.classList.remove("is-spinning", "is-loss", "is-win");
+    wheelPointer.style.transform = "rotate(0deg)";
+    wheelPointer.style.setProperty("--pointer-final-rotation", `${pointerRotation}deg`);
+    void wheelPointer.offsetWidth;
+    wheelPointer.classList.add("is-spinning");
     renderGame();
     if (caseRound) caseRound.textContent = String(gameState.round + 1).padStart(2, "0");
 
     await wait(reducedMotion ? 50 : 2850);
-    wheelDial.classList.remove("is-spinning");
-    wheelDial.style.transform = `rotate(${wheelRotation}deg)`;
+    wheelPointer.classList.remove("is-spinning");
+    wheelPointer.style.transform = `rotate(${pointerRotation}deg)`;
+    wheelPointer.classList.add(won ? "is-win" : "is-loss");
     wheelDial.classList.add(won ? "is-win" : "is-loss");
 
     if (won) {
@@ -705,6 +780,8 @@ if (attemptButton) {
       caseTrack.style.transform = `translate3d(-${targetOffset}px, 0, 0)`;
       await wait(reducedMotion ? 50 : 4400);
 
+      celebrateDrop();
+      playWinChime(winAudio);
       gameState.upgrades.push(prize.id);
       pendingDropId = prize.id;
       caseResult.textContent = `${prize.rarity.toUpperCase()} DROP — ${prize.title} unlocked. Choose whether to equip it now.`;
@@ -738,7 +815,11 @@ document.querySelectorAll("[data-bet-amount]").forEach((button) => {
     const wheelDial = document.querySelector("[data-wheel-dial]");
     if (wheelDial) {
       wheelDial.classList.remove("is-win", "is-loss");
-      wheelDial.style.transform = "rotate(0deg)";
+    }
+    const wheelPointer = document.querySelector("[data-wheel-pointer]");
+    if (wheelPointer) {
+      wheelPointer.classList.remove("is-spinning", "is-win", "is-loss");
+      wheelPointer.style.transform = "rotate(0deg)";
     }
     saveGame();
     renderGame();
@@ -789,13 +870,10 @@ if (cheatInput) {
       return;
     }
 
-    const newlyUnlocked = designItems.filter((item) => !gameState.upgrades.includes(item.id)).length;
-    gameState.upgrades = [...new Set([...gameState.upgrades, ...designItems.map((item) => item.id)])];
+    gameState.balance += 150;
     saveGame();
     renderGame();
-    cheatResult.textContent = newlyUnlocked
-      ? `Code accepted! All ${designItems.length} designs are unlocked. Equip one from the collection.`
-      : "All designs are already unlocked.";
+    cheatResult.textContent = "Code accepted! 150 tokens were added to your balance.";
     cheatInput.value = "";
   });
 }
