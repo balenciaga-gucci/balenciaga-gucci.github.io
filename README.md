@@ -8,7 +8,9 @@ A lightweight personal portfolio for the SITE 1101 individual project at ADA Uni
 - `about.html` — student background and an interactive field-notes exercise. Answers are saved in the visitor's browser; detected person names in the first answer are searched on Wikipedia and Openverse.
 - `projects.html` — Project 1, Hour of Code, and Robotics.
 - `uppgrader.html` — the Uppgrader wheel, token earners, and aesthetic collection.
-- `assets/` — styles, the small menu/progress script, and original SVG illustrations.
+- `assets/` — styles, the site script, original SVG illustrations, project photos, and the authorized portrait-hover audio recording.
+
+The default portfolio presentation uses a restrained black-and-white editorial layout. Unlocked Uppgrader designs remain available as alternate looks.
 
 **Uppgrader** is a fictional style-drop game. It starts with 3 tokens; choose a 1-, 2-, or 3-token wager. Win chances are 20%, 27%, and 50%, respectively. The stationary full-circle dial shows the success chance as a green sector; a clockwise-spinning pointer must stop in green to win. A win opens a second, case-style reel that awards one unowned design, with a celebratory animation and synthesized chime. There are 13 original themes: Rare Neo-brutalism, Pixel art, and Voxel Workshop; Epic Y2K, Wabi-sabi, Neon Coastline, and Heartline RPG; Mythic Ethereal, Bohemian, Cinder Crown, and Aether Arena; Legendary Synthwave and Final Chamber. Initial drop odds are Rare 56%, Epic 28%, Mythic 14%, and Legendary 2%; available odds adjust as designs are unlocked. Each new design can be equipped immediately from the case reveal or later from the collection. Equipping a look changes the portfolio's typography, layout, shapes, and visual style. The game-inspired themes use original names and artwork with broad genre cues, not copied game assets or interfaces.
 
@@ -16,8 +18,9 @@ Earn 1 token for each minute the website is open, or use the Token clicker to ea
 
 ## Before publishing
 
-- Add a profile photo you are comfortable publishing and update its `alt` text. The home page currently uses an illustration because the referenced `image.png` was not present in the project or Downloads folder.
-- Replace the project illustrations with photos or screenshots of the finished work when available.
+- Review the home-page portrait and its `alt` text before publishing.
+- Hovering over the home-page portrait plays `assets/erika_phonk.mp3` and stops and rewinds it when the pointer leaves. Some browsers may block sound until the visitor interacts with the page.
+- The project detail page includes photos for the gates, Hour of Code, and robotics projects; the home-page previews still use original illustrations.
 - Review the project descriptions and add any remaining public project links.
 - Preview all pages on desktop and mobile, and check that every image and link works.
 

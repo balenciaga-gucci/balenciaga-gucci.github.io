@@ -11,6 +11,44 @@ if (menuButton && navigation) {
   });
 }
 
+const portraitFrame = document.querySelector(".portrait-frame");
+const portraitAudio = document.querySelector("[data-portrait-audio]");
+const portraitCaption = portraitFrame?.querySelector(".photo-caption");
+
+if (portraitFrame && portraitAudio && portraitCaption) {
+  const defaultCaption = portraitCaption.textContent;
+  let pointerIsOverPortrait = false;
+
+  portraitFrame.addEventListener("pointerenter", () => {
+    pointerIsOverPortrait = true;
+    const playback = portraitAudio.play();
+
+    if (playback) {
+      playback.catch((error) => {
+        if (error.name === "AbortError") return;
+        console.warn("Portrait hover audio could not start.", error);
+        if (!pointerIsOverPortrait) return;
+
+        portraitCaption.textContent = error.name === "NotAllowedError"
+          ? "AUDIO BLOCKED · CLICK THE PAGE, THEN HOVER AGAIN"
+          : "AUDIO COULD NOT PLAY";
+      });
+    }
+  });
+
+  portraitFrame.addEventListener("pointerleave", () => {
+    pointerIsOverPortrait = false;
+    portraitAudio.pause();
+    portraitAudio.currentTime = 0;
+    portraitCaption.textContent = defaultCaption;
+  });
+
+  portraitAudio.addEventListener("error", () => {
+    console.error("Portrait hover audio file could not be loaded.", portraitAudio.error);
+    if (pointerIsOverPortrait) portraitCaption.textContent = "AUDIO FILE COULD NOT BE LOADED";
+  });
+}
+
 document.querySelectorAll("[data-year]").forEach((element) => {
   element.textContent = String(new Date().getFullYear());
 });
