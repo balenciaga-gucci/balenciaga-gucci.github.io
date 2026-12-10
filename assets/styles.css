@@ -1094,3 +1094,324 @@ body[data-aesthetic="final-chamber"] .design-card h3 { color: var(--ink); }
   body[data-aesthetic="cinder-crown"] .peek-card:last-child,
   body[data-aesthetic="final-chamber"] .peek-card:last-child { grid-column: auto; }
 }
+
+body[data-aesthetic] .site-header {
+  padding-inline: 16px;
+  background: var(--skin-surface);
+}
+body[data-aesthetic] .site-footer {
+  padding-inline: 16px;
+  background: var(--skin-surface);
+}
+body[data-aesthetic] .interior-intro {
+  max-width: none;
+  padding: clamp(30px, 5vw, 66px);
+  border: var(--skin-border);
+  background: var(--skin-surface);
+  box-shadow: var(--skin-shadow);
+}
+body[data-aesthetic] .about-facts {
+  gap: 12px;
+  border: 0;
+}
+body[data-aesthetic] .fact-card {
+  min-width: 0;
+  padding: 22px;
+  border: var(--skin-border);
+  border-radius: var(--skin-radius);
+  background: var(--skin-card-one);
+  box-shadow: var(--skin-shadow);
+}
+body[data-aesthetic] .fact-card + .fact-card { padding-left: 22px; border-left: var(--skin-border); }
+body[data-aesthetic] .fact-card:nth-child(2) { background: var(--skin-card-two); }
+body[data-aesthetic] .fact-card:nth-child(3) { background: var(--skin-card-three); }
+body[data-aesthetic] .quest-section { margin-top: 40px; }
+body[data-aesthetic] .quest-card {
+  border: var(--skin-border);
+  box-shadow: var(--skin-shadow);
+}
+body[data-aesthetic] .quest-marker {
+  border-radius: var(--skin-radius);
+  background: var(--skin-surface);
+}
+body[data-aesthetic] .project-list { border: 0; }
+body[data-aesthetic] .project-detail {
+  margin-block: 16px;
+  padding: clamp(18px, 3vw, 34px);
+  border: var(--skin-border);
+  border-radius: var(--skin-radius);
+  background: var(--skin-surface);
+  box-shadow: var(--skin-shadow);
+}
+body[data-aesthetic] .project-detail:nth-child(even) { background: var(--skin-card-two); }
+body[data-aesthetic] .project-image {
+  border: var(--skin-border);
+  border-radius: var(--skin-radius);
+  background: var(--skin-card-one);
+  box-shadow: var(--skin-shadow);
+}
+body[data-aesthetic] .project-image-gallery img {
+  border-color: var(--paper);
+  border-radius: max(0px, calc(var(--skin-radius) - 4px));
+}
+body[data-aesthetic] .project-tags span {
+  border-color: var(--line);
+  border-radius: var(--skin-radius);
+  color: var(--ink);
+}
+body[data-aesthetic] .page-next {
+  margin-top: 30px;
+  padding-inline: 22px;
+  border: var(--skin-border);
+  border-radius: var(--skin-radius);
+  background: var(--skin-surface);
+  box-shadow: var(--skin-shadow);
+}
+body[data-aesthetic] .luck-booth,
+body[data-aesthetic] .earn-panel,
+body[data-aesthetic] .cheat-panel,
+body[data-aesthetic] .design-inventory {
+  border: var(--skin-border);
+  border-radius: var(--skin-radius);
+  box-shadow: var(--skin-shadow);
+}
+body[data-aesthetic] .minigame-card,
+body[data-aesthetic] .design-card,
+body[data-aesthetic] .upgrade-card {
+  border: var(--skin-border);
+  border-radius: var(--skin-radius);
+  box-shadow: var(--skin-shadow);
+}
+body[data-aesthetic] .roll-button,
+body[data-aesthetic] .clicker-button,
+body[data-aesthetic] .style-choice {
+  border: var(--skin-border);
+  border-radius: var(--skin-radius);
+  background: var(--green);
+  box-shadow: var(--skin-shadow);
+  color: var(--paper);
+}
+body[data-aesthetic] .design-swatch { border-radius: max(0px, calc(var(--skin-radius) - 4px)); }
+
+body[data-aesthetic="neo-brutalism"] .site-header,
+body[data-aesthetic="neo-brutalism"] .site-footer { border-width: 3px; }
+body[data-aesthetic="neo-brutalism"] .interior-page,
+body[data-aesthetic="neo-brutalism"] .home-page { position: relative; }
+body[data-aesthetic="neo-brutalism"] .interior-intro { transform: rotate(-1deg); }
+body[data-aesthetic="neo-brutalism"] .interior-intro h1 { font-size: clamp(64px, 10vw, 118px); }
+body[data-aesthetic="neo-brutalism"] .fact-card:nth-child(2),
+body[data-aesthetic="neo-brutalism"] .project-detail:nth-child(even) { transform: translateY(12px); }
+body[data-aesthetic="neo-brutalism"] .project-image-gallery img { border-width: 4px; }
+body[data-aesthetic="neo-brutalism"] .quest-section,
+body[data-aesthetic="neo-brutalism"] .quest-card { border-width: 3px; }
+body[data-aesthetic="neo-brutalism"] .button-dark,
+body[data-aesthetic="neo-brutalism"] .roll-button,
+body[data-aesthetic="neo-brutalism"] .clicker-button,
+body[data-aesthetic="neo-brutalism"] .style-choice { text-transform: uppercase; }
+body[data-aesthetic="neo-brutalism"] .home-note { border-block: 3px solid var(--ink); }
+
+body[data-aesthetic="pixel-art"] { --sans: "IBM Plex Mono", monospace; }
+body[data-aesthetic="pixel-art"] .site-header,
+body[data-aesthetic="pixel-art"] .site-footer { border: 3px dashed var(--green); }
+body[data-aesthetic="pixel-art"] .wordmark,
+body[data-aesthetic="pixel-art"] .site-nav a,
+body[data-aesthetic="pixel-art"] .github-link { font-family: var(--mono); letter-spacing: 0; }
+body[data-aesthetic="pixel-art"] .interior-intro { border-style: dashed; }
+body[data-aesthetic="pixel-art"] .interior-intro h1 { font: 20px/1.9 var(--serif); letter-spacing: 0; }
+body[data-aesthetic="pixel-art"] .fact-card,
+body[data-aesthetic="pixel-art"] .quest-section,
+body[data-aesthetic="pixel-art"] .quest-card,
+body[data-aesthetic="pixel-art"] .project-detail,
+body[data-aesthetic="pixel-art"] .page-next { border-style: dashed; }
+body[data-aesthetic="pixel-art"] .quest-marker,
+body[data-aesthetic="pixel-art"] .project-image-gallery img { image-rendering: pixelated; }
+body[data-aesthetic="pixel-art"] .project-image-gallery { grid-template-columns: 1fr 1fr; }
+body[data-aesthetic="pixel-art"] .roll-button,
+body[data-aesthetic="pixel-art"] .clicker-button,
+body[data-aesthetic="pixel-art"] .style-choice { text-transform: uppercase; letter-spacing: .04em; }
+
+body[data-aesthetic="voxel-menu"] .site-header,
+body[data-aesthetic="voxel-menu"] .site-footer { border: 3px solid #536343; box-shadow: 5px 5px 0 #576448; }
+body[data-aesthetic="voxel-menu"] .interior-intro,
+body[data-aesthetic="voxel-menu"] .fact-card,
+body[data-aesthetic="voxel-menu"] .quest-section,
+body[data-aesthetic="voxel-menu"] .project-detail,
+body[data-aesthetic="voxel-menu"] .page-next { border-width: 3px; box-shadow: 7px 7px 0 #576448; }
+body[data-aesthetic="voxel-menu"] .interior-intro h1 { font-family: "Space Grotesk", sans-serif; font-weight: 700; text-transform: uppercase; }
+body[data-aesthetic="voxel-menu"] .fact-card:nth-child(2) { transform: translateY(12px); }
+body[data-aesthetic="voxel-menu"] .project-detail:nth-child(even) { transform: translateY(10px); }
+body[data-aesthetic="voxel-menu"] .project-image-gallery img { border: 4px solid #536343; box-shadow: 4px 4px 0 #576448; }
+
+body[data-aesthetic="y2k"] .site-header,
+body[data-aesthetic="y2k"] .site-footer { border: 1px solid #ffffffd9; border-radius: 48px; }
+body[data-aesthetic="y2k"] .interior-intro { border-radius: 42px; backdrop-filter: blur(18px); }
+body[data-aesthetic="y2k"] .interior-intro h1 { font-family: "Orbitron", sans-serif; font-size: clamp(45px, 8vw, 88px); letter-spacing: -.08em; }
+body[data-aesthetic="y2k"] .fact-card,
+body[data-aesthetic="y2k"] .quest-section,
+body[data-aesthetic="y2k"] .quest-card,
+body[data-aesthetic="y2k"] .project-detail,
+body[data-aesthetic="y2k"] .page-next { border-color: #fff; backdrop-filter: blur(15px); }
+body[data-aesthetic="y2k"] .fact-card:nth-child(2),
+body[data-aesthetic="y2k"] .project-detail:nth-child(even) { transform: translateY(18px); }
+body[data-aesthetic="y2k"] .project-image { padding: 13px; }
+body[data-aesthetic="y2k"] .project-image-gallery img { border: 4px solid #fff; }
+body[data-aesthetic="y2k"] .hero h1 em,
+body[data-aesthetic="y2k"] .interior-intro h1 em { background: linear-gradient(90deg, #d72e9b, #32b9dc); background-clip: text; color: transparent; }
+
+body[data-aesthetic="synthwave"] .site-header,
+body[data-aesthetic="synthwave"] .site-footer { border-color: #ff4bbb; background: #100d25e8; }
+body[data-aesthetic="synthwave"] .interior-intro { border-color: #19d8ee; background: linear-gradient(120deg, #21103e, #182346); }
+body[data-aesthetic="synthwave"] .interior-intro h1 { font-family: "Orbitron", sans-serif; font-size: clamp(54px, 9vw, 100px); text-shadow: 0 0 25px #db39e588; }
+body[data-aesthetic="synthwave"] .fact-card,
+body[data-aesthetic="synthwave"] .quest-section,
+body[data-aesthetic="synthwave"] .quest-card,
+body[data-aesthetic="synthwave"] .project-detail,
+body[data-aesthetic="synthwave"] .page-next { border-color: #ff4bbb; background-image: linear-gradient(145deg, #21103e, #182346); }
+body[data-aesthetic="synthwave"] .fact-card:nth-child(2),
+body[data-aesthetic="synthwave"] .project-detail:nth-child(even) { border-color: #19d8ee; }
+body[data-aesthetic="synthwave"] .project-image-gallery img { border-color: #19d8ee; box-shadow: 0 0 20px #ff4bbb66; }
+body[data-aesthetic="synthwave"] .home-note { border-block: 1px solid #ff4bbb; }
+
+body[data-aesthetic="ethereal"] .site-header,
+body[data-aesthetic="ethereal"] .site-footer { border-color: transparent; background: transparent; }
+body[data-aesthetic="ethereal"] .interior-intro { max-width: 850px; margin-inline: auto; border: 0; background: transparent; box-shadow: none; text-align: center; }
+body[data-aesthetic="ethereal"] .interior-intro h1 { font-size: clamp(70px, 10vw, 126px); }
+body[data-aesthetic="ethereal"] .interior-intro .eyebrow::before,
+body[data-aesthetic="ethereal"] .interior-intro .eyebrow::after { content: "✧"; padding-inline: 12px; color: var(--orange); }
+body[data-aesthetic="ethereal"] .fact-card,
+body[data-aesthetic="ethereal"] .quest-section,
+body[data-aesthetic="ethereal"] .quest-card,
+body[data-aesthetic="ethereal"] .project-detail,
+body[data-aesthetic="ethereal"] .page-next { border-color: #fff; background-image: linear-gradient(140deg, #fffaff, #edf5f1); }
+body[data-aesthetic="ethereal"] .fact-card:nth-child(2),
+body[data-aesthetic="ethereal"] .project-detail:nth-child(even) { transform: translateY(22px); }
+body[data-aesthetic="ethereal"] .project-image-gallery img { border-radius: 45% 45% 8px 8px; }
+body[data-aesthetic="ethereal"] .project-detail-copy h2 { font-size: clamp(31px, 4vw, 48px); }
+
+body[data-aesthetic="bohemian"] .site-header,
+body[data-aesthetic="bohemian"] .site-footer { border-style: dashed; border-width: 2px; }
+body[data-aesthetic="bohemian"] .interior-intro { border-style: dashed; background-image: repeating-linear-gradient(45deg, #b962400c 0 2px, transparent 2px 12px); }
+body[data-aesthetic="bohemian"] .interior-intro h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(72px, 10vw, 120px); }
+body[data-aesthetic="bohemian"] .fact-card,
+body[data-aesthetic="bohemian"] .quest-section,
+body[data-aesthetic="bohemian"] .quest-card,
+body[data-aesthetic="bohemian"] .project-detail,
+body[data-aesthetic="bohemian"] .page-next { border-style: dashed; }
+body[data-aesthetic="bohemian"] .fact-card:nth-child(2),
+body[data-aesthetic="bohemian"] .project-detail:nth-child(even) { transform: rotate(1deg); }
+body[data-aesthetic="bohemian"] .fact-card:nth-child(3) { transform: rotate(-1deg); }
+body[data-aesthetic="bohemian"] .project-image-gallery img { border: 7px solid #f4e8d4; box-shadow: 4px 6px 0 #b9624040; }
+body[data-aesthetic="bohemian"] .quest-marker { border-radius: 50%; }
+
+body[data-aesthetic="wabi-sabi"] .interior-intro { border: 0; border-left: 2px solid #a76e51; background: transparent; box-shadow: none; }
+body[data-aesthetic="wabi-sabi"] .interior-intro h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(76px, 11vw, 132px); text-transform: none; }
+body[data-aesthetic="wabi-sabi"] .about-facts { gap: 0; border-block: 1px solid var(--line); }
+body[data-aesthetic="wabi-sabi"] .fact-card,
+body[data-aesthetic="wabi-sabi"] .fact-card:nth-child(2),
+body[data-aesthetic="wabi-sabi"] .fact-card:nth-child(3) { border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+body[data-aesthetic="wabi-sabi"] .fact-card + .fact-card { border-left: 1px solid var(--line); }
+body[data-aesthetic="wabi-sabi"] .quest-section,
+body[data-aesthetic="wabi-sabi"] .project-detail { border-color: #b7b2a5; background: #e4e0d5; }
+body[data-aesthetic="wabi-sabi"] .project-detail:nth-child(even) { transform: translateX(18px); }
+body[data-aesthetic="wabi-sabi"] .project-image-gallery img { border: 0; filter: sepia(.18) saturate(.72); }
+body[data-aesthetic="wabi-sabi"] .home-note { border-block: 1px solid #b7b2a5; }
+
+body[data-aesthetic="neon-coastline"] .site-header,
+body[data-aesthetic="neon-coastline"] .site-footer { border-color: #fff; border-radius: 30px; background: #fff8; backdrop-filter: blur(12px); }
+body[data-aesthetic="neon-coastline"] .interior-intro { border-color: #fff; border-radius: 38px 38px 8px 38px; background: linear-gradient(135deg, #fff8, #ffcae280); }
+body[data-aesthetic="neon-coastline"] .interior-intro h1 { font-family: "Orbitron", sans-serif; font-size: clamp(48px, 9vw, 100px); text-shadow: 0 5px 25px #dc438944; }
+body[data-aesthetic="neon-coastline"] .fact-card,
+body[data-aesthetic="neon-coastline"] .quest-section,
+body[data-aesthetic="neon-coastline"] .quest-card,
+body[data-aesthetic="neon-coastline"] .project-detail,
+body[data-aesthetic="neon-coastline"] .page-next { border-color: #fff; background-image: linear-gradient(135deg, #fff9, #f8d4e5aa); }
+body[data-aesthetic="neon-coastline"] .fact-card:nth-child(2),
+body[data-aesthetic="neon-coastline"] .project-detail:nth-child(even) { transform: translateY(14px); }
+body[data-aesthetic="neon-coastline"] .project-image-gallery img { border: 4px solid #fff; box-shadow: 0 0 24px #dc438966; }
+
+body[data-aesthetic="heartline-rpg"] .site-header,
+body[data-aesthetic="heartline-rpg"] .site-footer { border: 3px double #342c3c; }
+body[data-aesthetic="heartline-rpg"] .interior-intro { border: 4px double #342c3c; background: #fff7e8; }
+body[data-aesthetic="heartline-rpg"] .interior-intro h1 { font: clamp(20px, 3vw, 36px)/1.8 var(--serif); letter-spacing: 0; }
+body[data-aesthetic="heartline-rpg"] .fact-card,
+body[data-aesthetic="heartline-rpg"] .quest-section,
+body[data-aesthetic="heartline-rpg"] .quest-card,
+body[data-aesthetic="heartline-rpg"] .project-detail,
+body[data-aesthetic="heartline-rpg"] .page-next { border: 4px double #342c3c; background: #fff7e8; }
+body[data-aesthetic="heartline-rpg"] .fact-card:nth-child(2),
+body[data-aesthetic="heartline-rpg"] .project-detail:nth-child(even) { background: #edf0d8; }
+body[data-aesthetic="heartline-rpg"] .project-detail-copy h2,
+body[data-aesthetic="heartline-rpg"] .quest-copy h3 { font-family: "IBM Plex Mono", monospace; text-transform: uppercase; }
+body[data-aesthetic="heartline-rpg"] .project-image-gallery img { border: 3px solid #342c3c; }
+body[data-aesthetic="heartline-rpg"] .roll-button,
+body[data-aesthetic="heartline-rpg"] .clicker-button,
+body[data-aesthetic="heartline-rpg"] .style-choice { color: #fff7e8; }
+
+body[data-aesthetic="cinder-crown"] .site-header,
+body[data-aesthetic="cinder-crown"] .site-footer { border-color: #80634f; background: #171718e8; }
+body[data-aesthetic="cinder-crown"] .interior-intro { border-color: #80634f; background: linear-gradient(145deg, #302a27, #191819); }
+body[data-aesthetic="cinder-crown"] .interior-intro h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(76px, 10vw, 120px); }
+body[data-aesthetic="cinder-crown"] .fact-card,
+body[data-aesthetic="cinder-crown"] .quest-section,
+body[data-aesthetic="cinder-crown"] .quest-card,
+body[data-aesthetic="cinder-crown"] .project-detail,
+body[data-aesthetic="cinder-crown"] .page-next { border-color: #80634f; background: linear-gradient(145deg, #302a27, #191819); }
+body[data-aesthetic="cinder-crown"] .fact-card:nth-child(2),
+body[data-aesthetic="cinder-crown"] .project-detail:nth-child(even) { border-top: 2px solid #d47a4e; }
+body[data-aesthetic="cinder-crown"] .project-image-gallery img { border-color: #80634f; filter: sepia(.22) brightness(.8); }
+body[data-aesthetic="cinder-crown"] .project-detail-copy h2 { color: #ead9bd; font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(34px, 4.5vw, 54px); }
+
+body[data-aesthetic="aether-arena"] .site-header,
+body[data-aesthetic="aether-arena"] .site-footer { border-color: #9a7941; background: #101725e8; }
+body[data-aesthetic="aether-arena"] .interior-intro { border-color: #9a7941; background: linear-gradient(125deg, #19263b, #1a1d30 60%, #38263b); }
+body[data-aesthetic="aether-arena"] .interior-intro h1 { font-family: "Orbitron", sans-serif; font-size: clamp(50px, 8vw, 96px); text-transform: uppercase; }
+body[data-aesthetic="aether-arena"] .about-facts { grid-template-columns: 1fr 1fr; }
+body[data-aesthetic="aether-arena"] .fact-card,
+body[data-aesthetic="aether-arena"] .quest-section,
+body[data-aesthetic="aether-arena"] .quest-card,
+body[data-aesthetic="aether-arena"] .project-detail,
+body[data-aesthetic="aether-arena"] .page-next { border-color: #52698b; background: linear-gradient(145deg, #19263b, #1a1d30); }
+body[data-aesthetic="aether-arena"] .fact-card:nth-child(2),
+body[data-aesthetic="aether-arena"] .project-detail:nth-child(even) { border-color: #9a7941; }
+body[data-aesthetic="aether-arena"] .project-detail-copy h2 { color: #e5e2d7; font-family: "Orbitron", sans-serif; text-transform: uppercase; }
+body[data-aesthetic="aether-arena"] .project-image-gallery img { border-color: #9a7941; box-shadow: 0 0 20px #2c5e8b66; }
+body[data-aesthetic="aether-arena"] .quest-marker { border: 1px solid #d2a44c; }
+
+body[data-aesthetic="final-chamber"] .site-header,
+body[data-aesthetic="final-chamber"] .site-footer { border-color: #8e3b34; background: #171514ed; }
+body[data-aesthetic="final-chamber"] .interior-intro { border-color: #8e3b34; background: repeating-linear-gradient(0deg, #1b1716 0 4px, #211b19 4px 8px); }
+body[data-aesthetic="final-chamber"] .interior-intro::before { content: "SYSTEM // PROFILE ARCHIVE"; display: block; margin-bottom: 18px; color: #bb5145; font: 9px var(--mono); letter-spacing: .18em; }
+body[data-aesthetic="final-chamber"] .interior-intro h1 { font-family: "Barlow Condensed", sans-serif; font-size: clamp(76px, 11vw, 132px); letter-spacing: .02em; }
+body[data-aesthetic="final-chamber"] .fact-card,
+body[data-aesthetic="final-chamber"] .quest-section,
+body[data-aesthetic="final-chamber"] .quest-card,
+body[data-aesthetic="final-chamber"] .project-detail,
+body[data-aesthetic="final-chamber"] .page-next { border-color: #8e3b34; background: #1b1716e8; }
+body[data-aesthetic="final-chamber"] .fact-number,
+body[data-aesthetic="final-chamber"] .project-detail-copy > .eyebrow { color: #bb5145; }
+body[data-aesthetic="final-chamber"] .project-image-gallery img { border-color: #8e3b34; filter: grayscale(.55) brightness(.8); }
+body[data-aesthetic="final-chamber"] .project-detail-copy h2 { color: #eadfd1; font-family: "Barlow Condensed", sans-serif; font-size: clamp(36px, 5vw, 58px); text-transform: uppercase; }
+body[data-aesthetic="final-chamber"] .home-note { border-block: 1px solid #8e3b34; }
+
+@media (max-width: 760px) {
+  body[data-aesthetic] .interior-intro { padding: 26px 20px; }
+  body[data-aesthetic] .about-facts { grid-template-columns: 1fr; }
+  body[data-aesthetic] .fact-card,
+  body[data-aesthetic] .fact-card + .fact-card { padding: 18px; border: var(--skin-border); }
+  body[data-aesthetic] .project-detail,
+  body[data-aesthetic] .project-detail:nth-child(even) { grid-template-columns: 1fr; transform: none; }
+  body[data-aesthetic] .project-detail-reverse .project-image,
+  body[data-aesthetic] .project-detail-reverse .project-detail-copy { order: initial; }
+  body[data-aesthetic] .page-next { gap: 14px; padding: 18px; }
+  body[data-aesthetic="neo-brutalism"] .fact-card:nth-child(2),
+  body[data-aesthetic="voxel-menu"] .fact-card:nth-child(2),
+  body[data-aesthetic="y2k"] .fact-card:nth-child(2),
+  body[data-aesthetic="synthwave"] .fact-card:nth-child(2),
+  body[data-aesthetic="ethereal"] .fact-card:nth-child(2),
+  body[data-aesthetic="bohemian"] .fact-card:nth-child(2),
+  body[data-aesthetic="neon-coastline"] .fact-card:nth-child(2),
+  body[data-aesthetic="heartline-rpg"] .fact-card:nth-child(2),
+  body[data-aesthetic="cinder-crown"] .fact-card:nth-child(2),
+  body[data-aesthetic="aether-arena"] .fact-card:nth-child(2) { transform: none; }
+  body[data-aesthetic="bohemian"] .fact-card:nth-child(3) { transform: none; }
+}
