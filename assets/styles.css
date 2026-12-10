@@ -88,6 +88,7 @@ h1, h2, h3, p { margin-top: 0; }
 .home-note > span { justify-self: end; color: var(--muted); font: 10px var(--mono); text-transform: uppercase; letter-spacing: .08em; }
 .site-footer { display: flex; align-items: center; justify-content: space-between; min-height: 83px; border-top: 1px solid var(--line); gap: 12px; color: var(--muted); font-size: 11px; }
 .footer-mark { color: var(--ink); }
+.site-footer .wordmark { position: static; flex: 0 0 auto; transform: none; }
 .footer-mark .wordmark-mark { width: 26px; height: 26px; font-size: 14px; }
 .footer-github { color: var(--ink); text-decoration: none; font-weight: 600; }
 .copyright { font: 10px var(--mono); }
